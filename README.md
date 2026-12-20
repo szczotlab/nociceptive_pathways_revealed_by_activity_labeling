@@ -1,4 +1,4 @@
-# <div align="center">nociceptive_pathways_revealed_by_activity_labeling<br><br>[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)    [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17393232.svg)](https://doi.org/10.5281/zenodo.17393232)
+# <div align="center">nociceptive_pathways_revealed_by_activity_labeling<br><br>[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)    [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17393232.svg)](https://doi.org/10.5281/zenodo.17393232)<br>[![Web app DOI](https://img.shields.io/badge/Web%20app%20DOI-10.82595%2Fscilifelab.fnjt5--8b631-1f6feb.svg)](https://doi.org/10.82595/scilifelab.fnjt5-8b631)
 </div>
 
 ## Description
