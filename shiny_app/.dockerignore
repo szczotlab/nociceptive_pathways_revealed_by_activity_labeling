@@ -1,0 +1,7 @@
+# Paths are relative to this folder; **/ matches at any depth.
+# Data is downloaded from Zenodo during the build, so the local copy is not needed.
+**/data/
+**/.Rhistory
+**/.RData
+**/.Rproj.user/
+**/rsconnect/

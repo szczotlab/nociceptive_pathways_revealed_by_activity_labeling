@@ -7,7 +7,8 @@ de-Faria FM, Carballo GB, Maidana Capitan MB, Szczot I, Brodzki M, Karlsson C, N
 2025
 
 [Python notebooks](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/python_notebooks) were used to pre-process and analyze the scRNAseq data.<br><br>
-[Matlab application](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/Matlab) was used to preview and explore the analyzed data.<br>
+[Matlab application](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/Matlab) was used to preview and explore the analyzed data.<br><br>
+[Web gene browser (R Shiny)](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/shiny_app) is a web version of the Matlab application for exploring the data in a browser.<br>
 <img width="2067" height="1122" alt="SC_GeneBrowser" src="https://github.com/user-attachments/assets/08afd3b9-37c9-4d0c-8e20-82b99b632ec3" />
 
 
@@ -21,4 +22,4 @@ de-Faria FM, Carballo GB, Maidana Capitan MB, Szczot I, Brodzki M, Karlsson C, N
 
 ## Acknowledgement
 
-We would like to acknowledge the hard work of all authors of the article: De-Faria FM*, Carballo GB*, Maidana MB*, Szczot I, Brodzki M, Karlsson C, Flores LN, Olausson H, Larsson M, Szczot M. 
+We would like to acknowledge the hard work of all authors of the article: de-Faria FM*, Carballo GB*, Maidana Capitan MB*, Szczot I, Brodzki M, Karlsson C, Nascimento LF, Olausson H, Larsson M, Szczot M. 

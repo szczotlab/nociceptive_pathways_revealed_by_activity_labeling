@@ -11,3 +11,10 @@ ipython_config.py
 
 python_notebooks/R_data/
 python_notebooks/output/
+
+# Shiny app: data is downloaded from Zenodo during the Docker build (too big for GitHub)
+shiny_app/app/data/*.*
+shiny_app/**/.Rhistory
+shiny_app/**/.RData
+shiny_app/**/.Rproj.user/
+shiny_app/**/rsconnect/
