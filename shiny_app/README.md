@@ -2,8 +2,11 @@
 
 An R Shiny version of the Matlab [SC_GeneBrowser](../Matlab) for browsing the scRNA-seq data
 from *Hierarchical organization of pelvic nociceptive pathways revealed by activity labeling*.
-It is built to be hosted on [SciLifeLab Serve](https://serve.scilifelab.se), with a layout
-modelled on [ShinyCell](https://github.com/SGDDNB/ShinyCell) apps.
+It is hosted on [SciLifeLab Serve](https://serve.scilifelab.se), with a layout modelled on
+[ShinyCell](https://github.com/SGDDNB/ShinyCell) apps.
+
+**Use the app online:** <https://de-faria-et-al-genebrowser.serve.scilifelab.se/>
+(DOI: [10.82595/scilifelab.fnjt5-8b631](https://doi.org/10.82595/scilifelab.fnjt5-8b631))
 
 The app was built with the help of Anthropic's Claude model Opus 5.5, with the aim of
 reproducing the functionality of the Matlab SC_GeneBrowser as closely as possible.

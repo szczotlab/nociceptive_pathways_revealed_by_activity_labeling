@@ -8,7 +8,7 @@ de-Faria FM, Carballo GB, Maidana Capitan MB, Szczot I, Brodzki M, Karlsson C, N
 
 [Python notebooks](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/python_notebooks) were used to pre-process and analyze the scRNAseq data.<br><br>
 [Matlab application](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/Matlab) was used to preview and explore the analyzed data.<br><br>
-[Web gene browser (R Shiny)](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/shiny_app) is a web version of the Matlab application for exploring the data in a browser.<br>
+[Web gene browser (R Shiny)](https://github.com/szczotlab/nociceptive_pathways_revealed_by_activity_labeling/tree/main/shiny_app) is a web version of the Matlab application for exploring the data in a browser. Use it online at [de-faria-et-al-genebrowser.serve.scilifelab.se](https://de-faria-et-al-genebrowser.serve.scilifelab.se/) (hosted on SciLifeLab Serve, DOI: [10.82595/scilifelab.fnjt5-8b631](https://doi.org/10.82595/scilifelab.fnjt5-8b631)).<br>
 <img width="2067" height="1122" alt="SC_GeneBrowser" src="https://github.com/user-attachments/assets/08afd3b9-37c9-4d0c-8e20-82b99b632ec3" />
 
 
