@@ -111,9 +111,9 @@ Rscript -e 'shiny::runApp(".", port = 3838)'   # open http://localhost:3838
 
 ```bash
 cd shiny_app
-docker build --platform linux/amd64 -t <dockerhub-user>/sc-genebrowser:v1.0.0 .
-docker run --rm -p 3838:3838 <dockerhub-user>/sc-genebrowser:v1.0.0   # open http://localhost:3838
-docker push <dockerhub-user>/sc-genebrowser:v1.0.0
+docker build --platform linux/amd64 -t <dockerhub-user>/de-faria-et-al-genebrowser:v1.0.0 .
+docker run --rm -p 3838:3838 <dockerhub-user>/de-faria-et-al-genebrowser:v1.0.0   # open http://localhost:3838
+docker push <dockerhub-user>/de-faria-et-al-genebrowser:v1.0.0
 ```
 
 The Dockerfile installs the R packages from `renv.lock` with `renv::restore()`, as in the
@@ -128,7 +128,7 @@ keeps the R process running for 5 minutes after the last visitor leaves. The app
 uploads, so no upload size limit needs to be set.
 
 To publish on Serve: create a project, then add a **Shiny App** with
-- Image: `<dockerhub-user>/sc-genebrowser:v1.0.0`. Use a new tag for every update (a version number or a date such as `20261220`), never `latest`, and keep the image public on Docker Hub. A tag that has been deployed cannot be reused.
+- Image: `<dockerhub-user>/de-faria-et-al-genebrowser:v1.0.0`. Use a new tag for every update (a version number or a date such as `20261220`), never `latest`, and keep the image public on Docker Hub. A tag that has been deployed cannot be reused.
 - Path to site_dir: leave empty (the app is in `/srv/shiny-server/`, the default).
 - Port: `3838`
 - Permission: *Public*. This gives the app a DOI.

@@ -1,6 +1,6 @@
 # SC Gene Browser (web) for SciLifeLab Serve.
-# Build:  docker build --platform linux/amd64 -t <dockerhub-user>/sc-genebrowser:v1.0.0 .
-# Run:    docker run --rm -p 3838:3838 <dockerhub-user>/sc-genebrowser:v1.0.0
+# Build:  docker build --platform linux/amd64 -t <dockerhub-user>/de-faria-et-al-genebrowser:v1.0.0 .
+# Run:    docker run --rm -p 3838:3838 <dockerhub-user>/de-faria-et-al-genebrowser:v1.0.0
 #
 # R packages are installed with renv from renv.lock (exact versions). The base
 # images use the R version recorded in renv.lock (4.4.0).
