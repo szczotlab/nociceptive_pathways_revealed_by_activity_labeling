@@ -24,8 +24,8 @@ if app.Raw_counts.Value | app.SingleNormalization.Value
     t1 = strfind(Gene_string,app.GeneEditField.Value);
     index=find(~cellfun(@isempty,t1));
     if isempty(index)
-        errordlg('Wrong gene name, graph not updated')
-        UMapExp=[NaN];
+        %errordlg('Either a wrong gene or it is not one of the highly enriched ones so try lookign at only raw counts.')
+        UMapExp=[];
         UMapCtr=[Data.umap zeros(size(Data.umap,1),1)];
         return
     end

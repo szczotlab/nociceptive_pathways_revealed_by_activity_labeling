@@ -5,8 +5,9 @@ Fig=findall(0,'Type', 'figure');
 load_variables_from_mat_file(Fig);
 %Add_louvain_area_as_pseudogenes(AppHandle);
 stimDD = AppHandle.CampariChoice;
-stimDD.Items={'X: All Cells', '0:control','1: Peri-anal brush','2: Tail brush','3: Tail pinch','4: Colo-rectum stroke','5: Hair pull','6: Ano-rectum distension', ...
-'7: Colo-rectum distension','8: Bladder distension','9: AAV Tracing colon','10: AAV Tracing skin'}; 
+stimDD.Items= {'X: All Cells', '0: Control atlas', '1: Perianal brush','2: Tail brush','3: Tail pinch', '4: Colorectal stroke', ...
+    '5: Hair pull', '6: Anorectal distension', '7: Colorectal distension','8: Bladder stretch','9: Hairy-skin brush','10: Hairy-skin pinch', ...
+    '11: Unbiased CTB anorectum tracing','12: Unbiased CTB bladder tracing'};
 figure;
 H=axes;
 axis off;
@@ -32,5 +33,3 @@ HMinfo.Position=[0 0.7 0.2 0.3];
 HMinfo.LineStyle='none';
 Fig.UserData.Handles=[F H T1 T2 HM HMLLim HMRLim HMinfo];
 AppHandle.triggerGeneEditFieldValueChanged();
-figure(Fig)
-drawnow;

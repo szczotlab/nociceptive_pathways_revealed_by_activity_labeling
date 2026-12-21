@@ -77,7 +77,7 @@ for i = 1:numel(uniqueCategories)
     end
 end
 hold off;
-title(['Dot Plot: ', geneName, ' Expression per Category in', app.CampariChoice.Value]);
+title(['Dot Plot: ', geneName, ' Expression per Category']);
 xlabel('Category');
 ylabel(['Normalized ', geneName, ' Expression']);
 grid on;
@@ -93,7 +93,7 @@ for i = 1:numel(uniqueCategories)
     end
 end
 hold off;
-title(['Dot Plot: Raw ', geneName, ' Expression per Category in ', app.CampariChoice.Value]);
+title(['Dot Plot: Raw ', geneName, ' Expression per Category']);
 xlabel('Category');
 ylabel(['Raw ', geneName, ' Expression']);
 grid on;
@@ -124,11 +124,11 @@ end
 
 %% Violin Plot: Normalized Gene Expression per Category
 subplot(3, 2, 3);
-violinPlot(genes, categories, ['Violin Plot: Normalized ', geneName, ' Expression in ', app.CampariChoice.Value], ['Normalized ', geneName, ' Expression in ', app.CampariChoice.Value], colors, dotSize, plotOrder);
+violinPlot(genes, categories, ['Violin Plot: Normalized ', geneName, ' Expression'], ['Normalized ', geneName, ' Expression'], colors, dotSize, plotOrder);
 
 %% Violin Plot: Raw Gene Expression per Category
 subplot(3, 2, 4);
-violinPlot(reads, categories, ['Violin Plot: Raw ', geneName, ' Expression in ', app.CampariChoice.Value], ['Raw ', geneName, ' Expression in ', app.CampariChoice.Value], colors, dotSize, plotOrder);
+violinPlot(reads, categories, ['Violin Plot: Raw ', geneName, ' Expression'], ['Raw ', geneName, ' Expression'], colors, dotSize, plotOrder);
 
 H=gcf;
 doubleFigureSize(H, 1.6);
@@ -176,7 +176,7 @@ for i = 1:numel(plotOrder)
     end
 end
 hold off;
-title(['Box-and-Whisker Plot: ', geneName, ' Normalized Expression in ', app.CampariChoice.Value]);
+title(['Box-and-Whisker Plot: ', geneName, ' Normalized Expression']);
 xlabel('Category');
 ylabel(['Normalized ', geneName, ' Expression']);
 x = 1:numel(plotOrder);
@@ -211,12 +211,17 @@ for i = 1:numel(plotOrder)
 end
 %comment out when not needed anymore
 hold off;
-title(['Box-and-Whisker Plot: ', geneName, ' Raw Expression in ', app.CampariChoice.Value]);
+title(['Box-and-Whisker Plot: ', geneName, ' Raw Expression']);
 xlabel('Category');
 ylabel(['Raw ', geneName, ' Expression']);
 x = 1:numel(plotOrder);
 set(gca, 'XTick', x, 'XTickLabel', plotOrder);
 grid off;
+%this is when gernating separate figures for paper ifgures
+%newFig=replotSubplotsInSeparateFigures(gcf)
+%savefig(strcat('C:\Users\marsz29\Desktop\Campari paper\Figure 2\First round of redoing Jan 25\FirstDump\',geneName));
+%close
+
 
 end
 
@@ -309,4 +314,5 @@ function colors = mapColorsToCategories(categories, colorScale)
 % maxVal = colorScale(2);
 % scaledCategories = (categories) / (max(colorScale) - min(colorScale));
 % colors = cmap(round(scaledCategories * (size(cmap, 1) - 1)) + 1, :);
+
 end

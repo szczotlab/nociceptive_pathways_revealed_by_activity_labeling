@@ -11,9 +11,6 @@ HMRLim=app.UIFigure.UserData.Handles(7);
 HMinfo=app.UIFigure.UserData.Handles(8);
 
 [UMapExp,UMapCtr,top,Bott]=map_stim(app);
-if isnan(UMapExp);
-    return
-end
 if isempty(UMapExp)
     %errordlg('No cells in this category');
     if app.CampariExpressionButton.Value;
@@ -132,7 +129,7 @@ if ~isempty(UMapExp)
         HMinfo.String=sprintf(strcat(app.GeneEditField.Value,'\n',app.CampariChoice.Value,...
         '\n','max min \n', num2str(max(UMapExp(:,3))),'\n', num2str(min(UMapExp(:,3))))); 
     elseif app.LouvainButton.Value
-        HMinfo.String=sprintf(strcat('Louvain\n',app.CampariChoice.Value)); 
+        HMinfo.String=sprintf('Louvain'); 
     elseif app.AreaButton.Value
         HMinfo.String=sprintf(strcat('Cell area pixels \n','\nscale\n ',...
             'max min \n', num2str(max(UMapExp(:,3))),'\n', num2str(min(UMapExp(:,3))))); 
